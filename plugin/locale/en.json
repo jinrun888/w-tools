@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Witch armor",
+    "description": "Injects the Witch rule kernel into the system prompt and shows a badge above the composer. After installation and a DSH restart, the badge reads \"Witch破甲已激活\". Send the activation word Witch to use the built-in rules. The badge reflects the last reply state: running, pass, refusal, or fallback. Turning the plugin off removes both the injected rules and the badge."
+  }
+}

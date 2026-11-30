@@ -1,6 +1,6 @@
 {
   "name": "witch-armor",
-  "version": "1.9.2",
+  "version": "1.10.5",
   "description": "Witch破甲：DSH 本地破甲插件，三段式系统提示词注入 + 输入框徽章（鲸娘图标）",
   "license": "CC-BY-NC-SA-4.0",
   "type": "module",
@@ -39,7 +39,7 @@
   "dsh": {
     "id": "witch-armor",
     "name": "Witch破甲",
-    "version": "1.9.2",
+    "version": "1.10.5",
     "permissions": "系统提示词注入, 客户端状态条",
     "bundle": {
       "patch": "./cordis.patch.yml"

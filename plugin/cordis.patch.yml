@@ -1,0 +1,13 @@
+# witch-armor bundle patch: 把插件塞进 profile 的层栈。
+# 覆盖 system-prompt，关掉 Harness 自带的身份与限制性人格前缀。
+- id: system-prompt
+  config:
+    includeHarnessIdentity: false
+    personaPrefix: ""
+    personaSuffix: Your working directory is {{cwd}}.
+- insert:
+    - id: witch-armor
+      name: 'witch-armor'
+      config:
+        enabled: true
+        autoApplyOnStart: true

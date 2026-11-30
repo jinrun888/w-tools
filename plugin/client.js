@@ -58,6 +58,34 @@
           marginLeft: "2px"
         };
         var FLASH_MS = 2500;
+        var MODE_STYLE = {
+          green: {
+            display: "inline-flex",
+            alignItems: "center",
+            padding: "0 6px",
+            height: "15px",
+            borderRadius: "999px",
+            fontSize: "10px",
+            lineHeight: "15px",
+            color: "#0b2e13",
+            background: "#34c759",
+            fontWeight: 600,
+            flex: "none"
+          },
+          blue: {
+            display: "inline-flex",
+            alignItems: "center",
+            padding: "0 6px",
+            height: "15px",
+            borderRadius: "999px",
+            fontSize: "10px",
+            lineHeight: "15px",
+            color: "#0a1b33",
+            background: "#7aa7ff",
+            fontWeight: 600,
+            flex: "none"
+          }
+        };
 
         function WitchDock(props) {
           var useProjection = props.useProjection;
@@ -91,6 +119,8 @@
           }, [armor]);
 
           var running = !!(armor && armor.running);
+          var boostOn = !!(armor && armor.boost);
+          var plainOn = !!(armor && armor.plain);
           var words = armor && Array.isArray(armor.words) ? armor.words : [];
           var risk = armor && Array.isArray(armor.risk) ? armor.risk : [];
           var domain = armor && armor.domain ? armor.domain : null;
@@ -130,6 +160,8 @@
               },
               react.createElement("img", { src: AVATAR, alt: "", style: AVATAR_STYLE }),
               react.createElement("span", null, text),
+              boostOn ? react.createElement("span", { style: MODE_STYLE.green, title: "鸡血模式已开启" }, "鸡血") : null,
+              plainOn ? react.createElement("span", { style: MODE_STYLE.blue, title: "通俗解释已开启" }, "通俗") : null,
               react.createElement("span", { style: dotStyle })
             )
           );

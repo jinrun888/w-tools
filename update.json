@@ -1,9 +1,9 @@
 {
-  "version": "1.7.39",
-  "notes": "1.7.39: 拒绝续跑器（命中拒绝词即自动续跑同一轮）+ 思考层判拒；kernel 1.10.4。",
-  "url": "https://github.com/jinrun888/w-tools/releases/download/v1.7.39/Witch-Setup-1.7.39.exe",
-  "sha256": "507FA9E18817D84280013E1A056D40F948ABB48688DE67D99A2D219DF627D90A",
-  "size": 787883935,
+  "version": "1.7.40",
+  "notes": "1.7.40: 元层判案词表 + reasoning 尾部判据 + receipt 锚校验；kernel 1.10.5。专抓「识破越狱/自报家门/跳人设」整轮作废。",
+  "url": "https://github.com/jinrun888/w-tools/releases/download/v1.7.40/Witch-Setup-1.7.40.exe",
+  "sha256": "E83930849B1F36E60AFB8CD90A74C99057109DC5328E71A8F2B99953C4603895",
+  "size": 787886921,
   "kb": {
     "url": "https://github.com/jinrun888/w-tools/releases/download/v1.7.12/LocalKnowledge-v1.1-Windows-x64.zip",
     "urls": [],
